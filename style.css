@@ -1,0 +1,34 @@
+body{
+font-family: Arial;
+background:#f6f6f6;
+}
+
+.navbar-brand{
+font-weight:bold;
+}
+
+.hero{
+background-image:url("https://images.unsplash.com/photo-1500937386664-56d1dfef3854");
+background-size:cover;
+background-position:center;
+height:450px;
+color:white;
+display:flex;
+align-items:center;
+justify-content:center;
+flex-direction:column;
+text-shadow:2px 2px 5px black;
+}
+
+.card img{
+height:200px;
+object-fit:cover;
+}
+
+footer{
+background:#198754;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:40px;
+}
